@@ -62,7 +62,7 @@ df = pd.DataFrame([data])
 print("\nCollected Data:")
 print(df)
 
-# ✅ Save to Excel
+# Save to Excel
 excel_file = "text.xlsx"
 
 if os.path.exists(excel_file):
@@ -72,7 +72,7 @@ if os.path.exists(excel_file):
 else:
     df.to_excel(excel_file, index=False)
 
-# ✅ Function to check missing values
+# Function to check missing values
 def information_2(df):
     null_info = df.isnull().sum().reset_index()
     null_info.columns = ["Column", "Missing Values"]
@@ -85,7 +85,7 @@ detail = information_2(df)
 print("\nMissing Data Report:")
 print(detail)
 
-# ✅ Save missing data report
+# Save missing data report
 missing_file = "null_missing_data.xlsx"
 
 if os.path.exists(missing_file):
